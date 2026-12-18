@@ -4,7 +4,7 @@ Site portfólio enxuto desenvolvido para **REUELCAR Estética Automotiva**, com 
 
 ## 🌐 Site Online
 
-* **GitHub Pages:** `https://reuelpombo.github.io/NOME-DO-REPOSITORIO/` *(substitua pelo nome real do repositório após publicar)*
+* **GitHub Pages:** `https://reuelpombo.github.io/reuelcar`
 
 ## ✨ Funcionalidades e Estrutura
 
