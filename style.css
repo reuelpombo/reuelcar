@@ -1,0 +1,355 @@
+:root {
+  --bg-black: #030406;
+  --surface: #07090d;
+  --surface-border: rgba(255, 255, 255, 0.14);
+  --text-main: #f4f7fa;
+  --text-muted: #b8c2cc;
+  --orange: #ff7b00;
+  --orange-hover: #ff9129;
+  --blue: #1e78c8;
+  --blue-hover: #2d8ee6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100vh;
+  background: var(--bg-black) !important;
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+main,
+section,
+header,
+footer {
+  background: transparent;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 24px 48px;
+}
+
+/* Cabeçalho com logotipo maior */
+.topbar {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+}
+
+.header-logo {
+  height: 68px;
+  width: auto;
+  max-width: min(320px, 68vw);
+  display: block;
+  mix-blend-mode: lighten;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Botões */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-orange {
+  background: var(--orange);
+  color: #030406;
+}
+
+.btn-orange:hover {
+  background: var(--orange-hover);
+}
+
+.btn-blue {
+  background: rgba(30, 120, 200, 0.2);
+  color: var(--text-main);
+  border: 1px solid rgba(30, 120, 200, 0.7);
+}
+
+.btn-blue:hover {
+  background: var(--blue);
+  border-color: var(--blue-hover);
+}
+
+.btn-ghost {
+  background: var(--surface);
+  color: var(--text-main);
+  border: 1px solid var(--surface-border);
+}
+
+.btn-ghost:hover {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Hero estilo referência (texto à esquerda, telinha de TV à direita no desktop) */
+.hero {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  align-items: center;
+  gap: 32px;
+  padding: 20px 0 38px;
+}
+
+.hero-left {
+  text-align: left;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--orange-hover);
+  background: rgba(255, 123, 0, 0.14);
+  border: 1px solid rgba(255, 123, 0, 0.45);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  margin-bottom: 16px;
+}
+
+.hero h1 em {
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  color: var(--text-main);
+}
+
+.hero h1 strong {
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  font-size: clamp(2.2rem, 4.4vw, 3.35rem);
+  color: var(--blue-hover);
+}
+
+.hero-desc {
+  color: var(--text-muted);
+  max-width: 500px;
+  font-size: 0.98rem;
+  margin-bottom: 18px;
+}
+
+.hero-highlight {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  border-left: 3px solid var(--orange);
+  padding-left: 12px;
+  margin-bottom: 22px;
+  max-width: 440px;
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-right {
+  display: flex;
+  justify-content: center;
+}
+
+/* Telinha de TV pequena e compacta */
+.tv-frame {
+  width: 100%;
+  max-width: 310px;
+  padding: 9px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 2px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.95);
+}
+
+.tv-frame::after {
+  content: "";
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--orange);
+  margin: 7px auto 0;
+  opacity: 0.9;
+}
+
+.tv-screen {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg-black);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tv-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Serviços */
+.services {
+  margin-bottom: 28px;
+}
+
+.services h2 {
+  font-size: 1.2rem;
+  margin-bottom: 14px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.card h3 {
+  font-size: 1.02rem;
+  margin-bottom: 6px;
+  color: var(--text-main);
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Caixa de chamada WhatsApp */
+.cta-box {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 12px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cta-box h2 {
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+.cta-box p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+/* Rodapé */
+.footer {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 18px 24px 28px;
+  border-top: 1px solid var(--surface-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.footer a {
+  color: var(--orange-hover);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-left {
+    text-align: center;
+  }
+
+  .hero-desc,
+  .hero-highlight {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-highlight {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .hero-cta {
+    justify-content: center;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tv-frame {
+    max-width: 270px;
+  }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REUELCAR | Estética Automotiva</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho com o logotipo maior no topo -->
+  <header class="topbar">
+    <a href="#topo" class="brand" aria-label="REUELCAR Estética Automotiva">
+      <img src="img/reuelcarlogo.png" alt="Logo REUELCAR Estética Automotiva" class="header-logo" />
+    </a>
+    <nav class="nav-actions">
+      <a href="#servicos" class="btn btn-ghost">Serviços</a>
+      <a href="#contato" class="btn btn-orange js-whats">Chamar no WhatsApp</a>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main id="topo" class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <span class="tag">Estética Automotiva &amp; Detalhamento</span>
+        <h1>
+          <em>Estética</em>
+          <strong>AUTOMOTIVA</strong>
+        </h1>
+        <p class="hero-desc">
+          Na REUELCAR, unimos técnica apurada e cuidado detalhado para oferecer soluções completas em Polimento, Vitrificação, Higienização e Estética automotiva.
+        </p>
+        <p class="hero-highlight">
+          ATENDIMENTO COM HORA MARCADA — ORÇAMENTO RÁPIDO PELO WHATSAPP
+        </p>
+        <div class="hero-cta">
+          <a href="#contato" class="btn btn-orange js-whats">CHAMAR NO WHATSAPP ↗</a>
+          <a href="#servicos" class="btn btn-blue">VER SERVIÇOS</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Telinha de TV compacta com o vídeo em loop -->
+        <div class="tv-frame" aria-label="Prévia em vídeo REUELCAR Estética Automotiva">
+          <div class="tv-screen">
+            <video class="tv-video" autoplay loop muted playsinline>
+              <source src="img/videocarrologo.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="services">
+      <h2>Serviços em Destaque</h2>
+      <div class="services-grid">
+        <article class="card">
+          <h3>Polimento &amp; Correção de Pintura</h3>
+          <p>Remoção de riscos leves, marcas de lavagem e oxidação para devolver o brilho espelhado.</p>
+        </article>
+        <article class="card">
+          <h3>Vitrificação &amp; Proteção</h3>
+          <p>Camada protetora contra sol, chuva, sujeira e agentes externos com alta repelência.</p>
+        </article>
+        <article class="card">
+          <h3>Higienização &amp; Detalhamento</h3>
+          <p>Limpeza profunda de estofados, plásticos, painel, caixas de roda e acabamento externo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="cta-box">
+      <div>
+        <h2>Agende uma avaliação do seu carro</h2>
+        <p>Envie fotos ou tire dúvidas direto no WhatsApp com atendimento rápido.</p>
+      </div>
+      <a href="#" class="btn btn-orange js-whats">Chamar no WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="ano"></span> REUELCAR — Estética Automotiva</span>
+    <a href="#" class="js-whats">WhatsApp: (51) 99999-9999</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
